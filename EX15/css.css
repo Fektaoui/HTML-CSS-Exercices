@@ -10,12 +10,12 @@ h1 {
 
 video {
     border: 1px solid blue;
-    width: 33%;
+    width: 60%;
     padding: 8px;
 }
 
 p{
     color: gray;
-    font-size: 10px;
+    font-size: 20px;
     font-style: italic;
 }
